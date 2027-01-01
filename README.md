@@ -1,16 +1,35 @@
-## Hi there 👋
+# Osman Özsoy
 
-<!--
-**osmnozs/osmnozs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring software engineer interested in cybersecurity.
+Currently learning C++.
 
-Here are some ideas to get you started:
+Based in Istanbul, Türkiye.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Interests
+
+- Software Engineering
+- Systems Programming
+- Cybersecurity
+- Linux
+
+## Certifications & Completed Courses
+
+https://cs50.harvard.edu/certificates/57279755-c288-4d9d-a519-f503ddf1eff3
+https://www.credly.com/badges/0d058125-ec20-4976-8522-5867b41f18c9/public_url
+https://www.open.edu/openlearn/science-maths-technology/approaches-software-development/content-section-0
+
+## Currently Studying
+
+- Cisco C++ Essentials 1
+- LearnCpp.com
+- Saylor Academy CS302: Software Engineering
+
+## Learning Roadmap
+
+- Cisco C++ Essentials 2
+- Cisco C++ Advanced
+
+## Repositories
+
+- [C++ Enlarged Labs](https://github.com/osmnozs/cpp-enlarged-labs)
+  — A collection of my C++ programming exercises.
