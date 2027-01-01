@@ -15,7 +15,9 @@ Based in Istanbul, Türkiye.
 ## Certifications & Completed Courses
 
 https://cs50.harvard.edu/certificates/57279755-c288-4d9d-a519-f503ddf1eff3
+
 https://www.credly.com/badges/0d058125-ec20-4976-8522-5867b41f18c9/public_url
+
 https://www.open.edu/openlearn/science-maths-technology/approaches-software-development/content-section-0
 
 ## Currently Studying
